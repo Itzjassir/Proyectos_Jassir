@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+**/dist/
+server/.env
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+client/.vite/
+.DS_Store
+Thumbs.db
+coverage/
